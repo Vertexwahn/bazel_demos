@@ -3,4 +3,4 @@
     SPDX-License-Identifier: Apache-2.0
 """
 
-bazel_dep(name = "rules_java", version = "9.9.0")
+bazel_dep(name = "rules_java", version = "10.0.0")
