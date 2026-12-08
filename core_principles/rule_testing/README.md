@@ -1,0 +1,1 @@
+    bazel test //mypkg:myrules_tests

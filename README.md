@@ -62,6 +62,7 @@ Pro tip: Ask you favorite AI to come up with an example in your desired language
 ### More complex examples
 
 - [OpenEXR](https://github.com/academysoftwarefoundation/openexr): OpenEXR's main build system is CMake, but it also comes with Bazel support. It also shows how to generate Sphinx documentation, etc.
+- [Vertexwahn/Blender-Launcher-V2-bazelized](https://github.com/Vertexwahn/Blender-Launcher-V2-bazelized)
 - [Vertexwahn/brdf-explorer-bazel](https://github.com/Vertexwahn/brdf-explorer-bazel): Disney BRDF Explorer ported to Qt6 and Bazel.
 - [Vertexwahn/LichtFeld-Studio-bazel](https://github.com/Vertexwahn/LichtFeld-Studio-bazel): [LichtFeld Studio](https://lichtfeld.io/) build with Bazel
 - [Vertexwahn/pbrt-v4-bazel](https://github.com/Vertexwahn/pbrt-v4-bazel): [pbrt, Version 4](https://github.com/mmp/pbrt-v4) build with Bazel

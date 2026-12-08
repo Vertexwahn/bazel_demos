@@ -1,0 +1,6 @@
+load("@rules_ada//ada:ada_binary.bzl", "ada_binary")
+
+ada_binary(
+    name = "hello_world",
+    srcs = ["main.adb"],
+)
